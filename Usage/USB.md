@@ -1,4 +1,4 @@
-### USB
+# USB
 
 USB drivers are built into the kernel. The `milkv-usb-duos` package contains userspace scripts for switching modes and a systemd unit for setting modes at boot time.
 
@@ -12,7 +12,7 @@ You can switch to Host Mode (USB-A) with:
 
 `milkv-usb-mode host` and then reboot. There are systemd services that handle the initialization. If you disable those, use `milkv-usb-init` to set things up after boot.
 
-#### Changing the USB gadget IP address
+## Changing the USB gadget IP address
 
 __Note that these instructions differ from the Milk-V docs__
 
@@ -23,7 +23,7 @@ You can edit `/etc/systemd/network/10-usb0.network` to set the IP. You should ke
         - 192.168.42.1/24
 ```
 
-#### Windows Internet Connection Sharing
+## Windows Internet Connection Sharing
 
 1. Click Network icon in system tray on the Windows host
 2. Click "Network and Internet Settings"
