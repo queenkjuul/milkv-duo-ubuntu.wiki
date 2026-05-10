@@ -1,3 +1,8 @@
+## Default Credentials
+
+Username: `root`
+Password: `milkv`
+
 ## Links
 
 - [My Linux patches](https://github.com/queenkjuul/linux)
