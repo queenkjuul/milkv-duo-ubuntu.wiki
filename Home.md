@@ -1,5 +1,3 @@
-# Ubuntu 24.04 + Mainline Linux 7.0 for Milk-V Duo S/256M RISC-V
-
 ## Links
 
 - [My Linux patches](https://github.com/queenkjuul/linux)
