@@ -44,15 +44,15 @@ or for `scripts/compile.sh`:
 
 `docker run -v $PWD:/root -it milkv-duo-ubuntu ./scripts/compile.sh`
 
-## Basic Customization
+# Basic Customization
 
 You can run `build.sh -c` to set the system hostname, root password, and CPU frequency mode. You can modify `scripts/second-stage.sh` before running `build.sh` to customize more advanced settings, like DNS servers, ZRAM, `fstab`, and more. Lastly, you can modify `scripts/first-boot.sh` to modify the first-boot behavior, but this isn't recommended.
 
-### Package Customization
+## Package Customization
 
 To simply add Ubuntu packages, modify `second-stage.sh` before building the image. To install custom packages, or modified versions of system packages, simply but the `.deb` files in the root of the repo (alongside `build.sh`). Any `.deb` file in the repo root will be installed, even if a newer version is available online. This guarantees that if you modify a package in this repo and build it, your version will be built into the image, not my version.
 
-## Advanced - Building Yourself
+# Advanced - Building Yourself
 
 After making changes to the source packages in this repo, you can use `scripts/compile.sh` to rebuild all of the source and binary packages [NOT TESTED RECENTLY], including the kernel, excluding `extras/`. It calls `debuild` twice per package - once to generate a source package, and again to generate a binary `.deb`. None of these packages are signed by default.
 
@@ -60,7 +60,7 @@ When the build script is run, any and all `.deb` files in the project root will 
 
 Note that because the `extras/` source packages are a directory down from the root, they are not built by `compile.sh` nor installed automatically after their `.deb` packages are generated. These are third-party projects that I include here unmodified solely to simplify distribution of their cross-compiled binary packages. Build instructions for them are not provided.
 
-### Manual Build Sequence
+## Manual Build Sequence
 
 The two general build commands for each package are:
 
@@ -71,7 +71,7 @@ Following the general order of `kernel -> install generated headers package -> b
 
 When you run `debuild` within one of the modules, the output will be placed in the repo root directory. When you run `./build.sh`, all `*.deb` files in the root directory will be installed automatically - just make sure all the ones you want are built ahead of time.
 
-#### Building Wireless Drivers for a new Kernel
+## Building Wireless Drivers for a new Kernel
 
 If you are not using the `compile.sh` script, but you are making modifications to the kernel and/or drivers, it is important to note the proper sequence for building them:
 

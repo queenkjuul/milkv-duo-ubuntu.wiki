@@ -32,7 +32,7 @@ If customizing the kernel, bear in mind that if you build the C906L remoteproc d
 
 1. Download and install the Arduino IDE
 2. Go to File > Preferences
-3. Paste this URL into the "Additional boards manager URLs" box: `https://github.com/queenkjuul/sophgo-arduino/releases/download/v0.2.9-qkj/package_sg200x_index.json`
+3. Paste this URL into the "Additional boards manager URLs" box: `https://github.com/queenkjuul/sophgo-arduino/releases/download/v0.2.9-qkj/package_sg200x_index.json` (note: better to go to [the releases page](https://github.com/queenkjuul/sophgo-arduino/releases) and copy the link to the latest json file instead)
    <img width="1524" height="1039" alt="image" src="https://github.com/user-attachments/assets/7e10fa13-fee0-4fde-a25c-169a79f012d6" />
 4. Go to Tools > Boards > Board Manager, search for "sg" and click "install" on the "SG200X by Sophgo" package, with the "0.2.9-qkj" version number
    <img width="742" height="581" alt="image" src="https://github.com/user-attachments/assets/4a88376a-4b5a-4446-a0ab-30853205c8da" />
