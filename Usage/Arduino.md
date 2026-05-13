@@ -43,3 +43,13 @@ If customizing the kernel, bear in mind that if you build the C906L remoteproc d
 7. Go to File > Examples > Basics > Blink
 8.  Click the Upload button (the -> arrow in the upper left)
 9.  You should see your LED blink!
+
+# Future Support
+
+## Mailbox
+
+The BSP mailbox driver will likely need to be fully rewritten to work with the standard mainline Linux Mailbox drivers, rather than the Sophgo vendor-specific implementation. I'm not totally convinced this would be super hard, but I haven't looked into it either.
+
+## Peripherals
+
+Right now only GPIO and PWM work. I cannot for the life of me figure out why UART and I2C don't work: I've looked at the vendor's Arduino bootloader code, and I don't see it doing anything that I'm not doing too, and I've tried manually poking the registers to enable the devices but have had no luck. I am really not an expert in anything to do with embedded development, this is probably going to need to be investigated by someone else. 
